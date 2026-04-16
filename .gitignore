@@ -1,0 +1,64 @@
+# ══════════════════════════════════════════════════════════════
+# AI Life OS — .gitignore
+# ══════════════════════════════════════════════════════════════
+
+# ── SECRETS (NEVER commit) ───────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── Node / Frontend ──────────────────────────────────────────
+node_modules/
+frontend/dist/
+.vite/
+*.tsbuildinfo
+package-lock.json
+
+# ── Database Files ───────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── OS Junk ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# ── IDE ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+
+# ── Temp / Test Scripts ──────────────────────────────────────
+test_sb.py
+test_history.py
+test_nlp.py
+test_supabase.py
+test_tc9.py
+test_timeframe.py
+check_prefs_table.py
+
+# ── Runtime / Generated ─────────────────────────────────────
+user_data/
+*.pptx
